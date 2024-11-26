@@ -1,5 +1,3 @@
-Dưới đây là hướng dẫn chi tiết các bước chạy quảng cáo trên Facebook, giúp bạn xây dựng chiến dịch quảng cáo hiệu quả:
-
 ### Bước 1: Tạo tài khoản quảng cáo
 Trước khi bắt đầu, bạn cần có tài khoản quảng cáo Facebook, tài khoản này được liên kết với Facebook Business Manager. Để tạo tài khoản quảng cáo:
 
